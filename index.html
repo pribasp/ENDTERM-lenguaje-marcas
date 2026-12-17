@@ -30,8 +30,8 @@
     <!--Sección Inicio-->
     <section id="inicio">
       <h1>Tu diario de tiro </h1>
-      <p>y mucho mas!</p>
-      <p>Registra entrenamientos y competiciones en una sola aplicación</p>
+      <p>¡y mucho mas!</p>
+      <p>Registra entrenamientos y competiciones en una sola aplicación.</p>
       <a href="#lista-espera">Apúntate a la lista de espera y no te pierdas ninguna novedad</a>
     </section>
     <!--Sección Funciones: para las "cajas" se usan tarjetas, cada bloque es una tarjeta-->
@@ -73,18 +73,17 @@
               <option value="pistola-pr">Pistola precisión 25mt</option>
               <option value="pistola-ai">Pistola aire comprimido 10mt</option>
               <option value="ipsc">Recorrido / IPSC</option>
-              <option value="carabina-prec">Carabina 22lr precisión</option>
+              <option value="carabina-prec">Carabina .22lr precisión</option>
               <option value="prs">PRS / Tiro dinámico</option>
               <option value="arco">Tiro con arco</option>
             </select>
-
             <table>
               <thead>
                 <tr>
                   <th>Fecha</th>
                   <th>Modalidad</th>
                   <th>Tipo</th>
-                  <th>Puntos</th>
+                  <th>Resultado</th>
                 </tr>
               </thead>
               <tbody id="sesiones">
@@ -127,24 +126,57 @@
               </tbody>
             </table>
           </div>
+          <!--Caja 2: Tiempo en ubicación club-->
+          <div class="caja">
+            <h3>¿Qué tiempo hace en el club?</h3>
+            <label for="club">Club</label>
+            <select id="club">
+              <option value="">Elige un club</option>
+              <option value="41.39,2.17">Barcelona</option>
+              <option value="40.42,-3.70">Madrid</option>
+              <option value="39.47,-0.38">Valencia</option>
+            </select>
+            <p>Temperatura: <span id="temperatura">--</span></p>
+            <p>Viento: <span id="viento">--</span></p>
+            <p>Lluvia: <span id="lluvia">--</span></p>
+            <p id="estado-tiempo"></p>
+          </div>
         </div>
-
-
     </section>
-
-
-
-    <!--Sección Demo-->
-
-
     <!--Sección Lista de espera-->
-
-
-    <!--Sección Quiénes somos-->
-
-
-
-
+    <section id="lista-espera">
+      <h2>Lista de espera</h2>
+      <p>Apúntate y te avisaremos cuando la aplicación esté disponible.</p>
+      <form id="formulario">
+        <!--Nombre-->
+        <label for="nombre">Nombre</label>
+        <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" minlength="2" required>
+        <p class="error">Escribe un nombre válido, de al menos 2 caracteres.</p>
+        <!--Correo electrónico-->
+        <label for="correo">Correo electrónico</label>
+        <input type="email" id="correo" name="correo" placeholder="nombre@correo.com" required>
+        <p class="error">Escribe un correo válido.</p>
+        <!--Selector: tirador/empresa/club de tiro-->
+        <label for="perfil">Soy…</label>
+        <select id="perfil" name="perfil" required>
+          <option value="">Elige una opción</option>
+          <option value="tirador">Tirador/a</option>
+          <option value="club">Club</option>
+          <option value="empresa">Empresa</option>
+        </select>
+        <p class="error">Elige una opción.</p>
+        <!--Boton "Apuntarme"-->
+        <button type="submit">Apuntarme</button>
+        <p id="mensaje"></p>
+      </form>
+      <p>Proyecto académico: no se guardan los datos.</p>
+    </section>
+    <!--Seccion Quienes somos-->
+    <section id="nosotros">
+      <h2>Quiénes somos</h2>
+      <p>Tirómetro nace de la afición al tiro deportivo y de la necesidad de tener todos los entrenamientos y competiciones en un mismo sitio.</p>
+      <p>Es un proyecto académico creado por una tiradora que quería dejar atrás las libretas y las hojas sueltas.</p>
+    </section>
   </main>
   <footer>
     <img src="assets/logo-claro.svg" alt="Tirómetro" width="160">

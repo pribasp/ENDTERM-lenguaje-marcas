@@ -1,0 +1,24 @@
+
+/* ------- Variables ------- */
+:root {
+    /*-- Paleta de colores --*/
+    --primario: #616161;
+    --acento: #FF9800;
+    --texto: #212121;
+    --borde: #757575;
+    --fondo: #F5F5F5;
+    --superficie: #FFFFFF;
+    --avisos: #E8E8E8;
+    --divisor: #BDBDBD;
+
+    /*-- Tipografia --*/
+    --titulos: "Montserrat", sans-serif;
+    --texto: "Open Sans", sans-serif;
+
+    /*-- Espaciado --*/
+    --espacio-s: 0.5rem;
+    --espacio-m: 1rem;
+    --espacio-l: 2rem;
+    --radio: 0.5rem;
+    --sombra: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
