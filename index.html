@@ -15,8 +15,141 @@
       <a href="index.html">
         <img src="assets/logo.svg" alt="Tirómetro, ir al inicio" width="200">
       </a>
-  </header>
-  <main></main>
-  <footer></footer>
+      <!--Menú superior de navegación por la página-->
+      <nav>
+        <ul>
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#funciones">Funciones</a></li>
+          <li><a href="#demo">Demo</a></li>
+          <li><a href="#lista-espera">Lista de espera</a></li>
+          <li><a href="#nosotros">Quiénes somos</a></li>
+        </ul>
+      </nav>
+    </header>
+  <main>
+    <!--Sección Inicio-->
+    <section id="inicio">
+      <h1>Tu diario de tiro </h1>
+      <p>y mucho mas!</p>
+      <p>Registra entrenamientos y competiciones en una sola aplicación</p>
+      <a href="#lista-espera">Apúntate a la lista de espera y no te pierdas ninguna novedad</a>
+    </section>
+    <!--Sección Funciones: para las "cajas" se usan tarjetas, cada bloque es una tarjeta-->
+    <section id="funciones">
+      <h2>Funciones</h2>
+      <div class="tarjetas">
+        <article class="tarjeta">
+          <img src="assets/favicon.svg" alt="" width="52">
+          <h3>Registrar sesiones</h3>
+          <p>Puntuación, fotos de la diana y notas</p>
+        </article>
+        <article class="tarjeta">
+          <img src="assets/favicon.svg" alt="" width="52">
+          <h3>Guardar competiciones</h3>
+          <p>Campeonatos y tiradas sociales</p>
+        </article>
+        <article class="tarjeta">
+          <img src="assets/favicon.svg" alt="" width="52">
+          <h3>Ver estadísticas</h3>
+          <p>Evolución por modalidad</p>
+        </article>
+        <article class="tarjeta">
+          <img src="assets/favicon.svg" alt="" width="52">
+          <h3>Consultar clubs</h3>
+          <p>Ubicación y tiempo previsto</p>
+        </article>
+      </div>
+    </section>
+    <!--Seccion Demo App-->
+    <section id="demo">
+        <h2>Prueba la demo</h2>
+        <!--La demo va en dos bloques: Registro por modalidad y Tiempo en club. Cada bloque en una caja-->
+        <div class="demo-cajas">
+        <!--Caja 1: Registro según modalidad -->
+          <div class="caja">
+            <label for="filtro">Filtrar por modalidad</label>
+            <select id="filtro">
+              <option value="todas">Todas las modalidades</option>
+              <option value="pistola-pr">Pistola precisión 25mt</option>
+              <option value="pistola-ai">Pistola aire comprimido 10mt</option>
+              <option value="ipsc">Recorrido / IPSC</option>
+              <option value="carabina-prec">Carabina 22lr precisión</option>
+              <option value="prs">PRS / Tiro dinámico</option>
+              <option value="arco">Tiro con arco</option>
+            </select>
+
+            <table>
+              <thead>
+                <tr>
+                  <th>Fecha</th>
+                  <th>Modalidad</th>
+                  <th>Tipo</th>
+                  <th>Puntos</th>
+                </tr>
+              </thead>
+              <tbody id="sesiones">
+                <tr data-modalidad="pistola-pr">
+                  <td>13/12</td>
+                  <td>Pistola precisión 25 m</td>
+                   <td>Competición</td>
+                    <td>52/60</td>
+                </tr>
+                <tr data-modalidad="pistola-ai">
+                  <td>10/12</td>
+                  <td>Pistola aire comprimido 10 m</td>
+                  <td>Entreno</td>
+                  <td>546/600</td>
+                </tr>
+                 <tr data-modalidad="ipsc">
+                  <td>06/12</td>
+                  <td>Recorridos / IPSC</td>
+                  <td>Competición</td>
+                  <td>78,4 %</td>
+                </tr>
+                <tr data-modalidad="carabina-prec">
+                  <td>29/11</td>
+                  <td>Carabina .22 LR precisión</td>
+                  <td>Entreno</td>
+                  <td>574/600</td>
+                </tr>
+                <tr data-modalidad="prs">
+                  <td>22/11</td>
+                  <td>PRS / Tiro dinámico</td>
+                  <td>Entreno</td>
+                  <td>71/100</td>
+                </tr>
+                <tr data-modalidad="arco">
+                  <td>15/11</td>
+                  <td>Tiro con arco</td>
+                  <td>Entreno</td>
+                  <td>512/600</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+
+    </section>
+
+
+
+    <!--Sección Demo-->
+
+
+    <!--Sección Lista de espera-->
+
+
+    <!--Sección Quiénes somos-->
+
+
+
+
+  </main>
+  <footer>
+    <img src="assets/logo-claro.svg" alt="Tirómetro" width="160">
+    <p>2026</p>
+    <p>Datos meteorológicos: <a href="https://open-meteo.com/">Open-Meteo</a></p>
+  </footer>
 </body>
 </html>
