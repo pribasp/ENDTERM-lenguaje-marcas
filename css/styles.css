@@ -228,15 +228,43 @@ footer {
 footer p {margin-bottom: 0;}
 footer a {color: var(--texto-claro);}
 
+/* ---- Imagen portada ---- */
+.portada-imagen {margin-top: var(--espacio-l);}
+
+.portada-imagen img {
+    display: block;
+    width: 100%;                  /* ocupa todo el ancho de su columna */
+    border-radius: var(--radio);
+}
+
+.portada-imagen figcaption {
+    margin-top: var(--espacio-s);
+    color: var(--primario);
+    font-size: 0.875rem;          /* 14px, texto secundario */
+}
+
 /*Estilo version Desktop */ 
     /*Diseño mobile-first, diseño general para mobil, especificaciones para desktop*/
 @media (min-width: 64rem) {
+    /* Cabecera */
     nav {width: auto;}
     nav ul {display: flex;}
 
+    /* Portada y lista de espera: dos columnas */
+    #inicio, #lista-espera {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: var(--espacio-l);
+    }
+
+    #inicio {align-items: center;}
+    .portada-imagen {margin-top: 0;}
+
+    /* Funciones y Demo tabla */
     .tarjetas {grid-template-columns: repeat(4, 1fr);}
     .demo-cajas {grid-template-columns: 2fr 1fr;}
 
+    /* Pie de página */
     footer {
         flex-direction: row;
         justify-content: space-between;
