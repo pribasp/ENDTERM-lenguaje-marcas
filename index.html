@@ -18,7 +18,7 @@
       <!--Menú superior de navegación por la página-->
       <nav>
         <ul>
-          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#inicio" class="activo">Inicio</a></li>
           <li><a href="#funciones">Funciones</a></li>
           <li><a href="#demo">Demo</a></li>
           <li><a href="#lista-espera">Lista de espera</a></li>
@@ -30,9 +30,9 @@
     <!--Sección Inicio-->
     <section id="inicio">
       <h1>Tu diario de tiro </h1>
-      <p>¡y mucho mas!</p>
+      <p>¡y mucho más!</p>
       <p>Registra entrenamientos y competiciones en una sola aplicación.</p>
-      <a href="#lista-espera">Apúntate a la lista de espera y no te pierdas ninguna novedad</a>
+      <a href="#lista-espera" class="boton">Apúntate a la lista de espera y no te pierdas ninguna novedad</a>
     </section>
     <!--Sección Funciones: para las "cajas" se usan tarjetas, cada bloque es una tarjeta-->
     <section id="funciones">
@@ -63,6 +63,7 @@
     <!--Seccion Demo App-->
     <section id="demo">
         <h2>Prueba la demo</h2>
+        <p>Datos de ejemplo para mostrar como funciona la aplicación</p>
         <!--La demo va en dos bloques: Registro por modalidad y Tiempo en club. Cada bloque en una caja-->
         <div class="demo-cajas">
         <!--Caja 1: Registro según modalidad -->
@@ -70,10 +71,10 @@
             <label for="filtro">Filtrar por modalidad</label>
             <select id="filtro">
               <option value="todas">Todas las modalidades</option>
-              <option value="pistola-pr">Pistola precisión 25mt</option>
-              <option value="pistola-ai">Pistola aire comprimido 10mt</option>
-              <option value="ipsc">Recorrido / IPSC</option>
-              <option value="carabina-prec">Carabina .22lr precisión</option>
+              <option value="pistola-pr">Pistola precisión 25 m</option>
+              <option value="pistola-ai">Pistola aire comprimido 10 m</option>
+              <option value="ipsc">Recorridos / IPSC</option>
+              <option value="carabina-prec">Carabina .22 LR precisión</option>
               <option value="prs">PRS / Tiro dinámico</option>
               <option value="arco">Tiro con arco</option>
             </select>
@@ -166,7 +167,7 @@
         </select>
         <p class="error">Elige una opción.</p>
         <!--Boton "Apuntarme"-->
-        <button type="submit">Apuntarme</button>
+        <button type="submit" class="boton">Apuntarme</button>
         <p id="mensaje"></p>
       </form>
       <p>Proyecto académico: no se guardan los datos.</p>
