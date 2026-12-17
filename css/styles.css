@@ -11,6 +11,7 @@
     --avisos: #E8E8E8;
     --divisor: #BDBDBD;
     --texto-boton: #212121;
+    --texto-claro: #FFFFFF;
 
     /*-- Tipografia --*/
     --titulos: "Montserrat", sans-serif;
@@ -130,12 +131,68 @@ nav a.activo {border-bottom-color: var(--acento);} /* sección actual */
 
 .tarjeta:hover {box-shadow: var(--sombra);} /* sombra al pasar el ratón */
 
-/* Estilo para version de escritorio */ 
+/*-- Organiza las cajas */
+.demo-cajas {
+    display: grid;
+    gap: var(--espacio-m);
+}
+
+/* Estilo de cada una de las cajas */
+.caja {
+    overflow-x: auto;
+    padding: var(--espacio-m);
+    background-color: var(--superficie);   /* fondo blanco */
+    border: 1px solid var(--divisor);
+    border-radius: var(--radio);           /* esquinas redondeadas */
+}
+
+/*Estilo/Formato a las etiquetas (p.e.:filtrar por modalidad, club... */
+label {
+    display: block;               /* la etiqueta se ubica en propia línea */
+    margin-bottom: var(--espacio-s);
+    font-weight: 600;
+}
+
+input, select {
+    width: 100%;
+    min-height: 3rem;             /* 48px */
+    margin-bottom: var(--espacio-m);
+    padding: 0 var(--espacio-m);
+    background-color: var(--superficie);
+    color: var(--texto);
+    font-family: var(--parrafo);
+    font-size: 1rem;
+    border: 1px solid var(--borde);
+    border-radius: var(--radio);
+}
+
+/* - Formato tabla demo + formato celdas tabla - */
+table {
+    width: 100%;
+    border-collapse: collapse;    /* junta los bordes de las celdas */
+}
+
+th, td { /*- Formato todas las celdas */
+    padding: var(--espacio-s);
+    text-align: left;
+    border-bottom: 1px solid var(--divisor);
+}
+
+th { /* - Formato cabecera tabla */
+    background-color: var(--primario);
+    color: var(--texto-claro);    /* texto blanco sobre gris */
+}
+
+
+/*Estilo version Desktop */ 
     /*Diseño mobile-first, diseño general para mobil, especificaciones para desktop*/
 @media (min-width: 64rem) {
     nav {width: auto;}
     nav ul {display: flex;}
 
     .tarjetas {grid-template-columns: repeat(4, 1fr);}
+    .demo-cajas {grid-template-columns: 2fr 1fr;}
 }
+
+
 
