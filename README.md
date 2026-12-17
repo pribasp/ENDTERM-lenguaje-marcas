@@ -46,12 +46,12 @@ El desarrollo del proyecto endterm se ha dividido en las siguientes fases:
 
 
 ## Declaración Transparente de IA
-Herramienta usada: Claude
 Usos de la IA:
-1. Asistencia en la creación y mejora de los bocetos y la paleta de colores
-2. Creación de imagenes para la página
-3. Asistencia en la corrección del código y su corrección
-4. Resolución de errores y explicación de éstos
+1. Asistencia en la creación y mejora de los bocetos y la paleta de colores (Canva / Claude)
+2. Creación de imagenes para la página (Canva)
+3. Ejemplos y explicaciones sobre HTML y CSS (Claude)
+4. Corrección del código y su corrección (Claude)
+5. Resolución de errores y explicación de éstos (Claude)
 
 
 ## Autoría
