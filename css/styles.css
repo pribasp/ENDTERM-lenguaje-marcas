@@ -12,6 +12,9 @@
     --divisor: #BDBDBD;
     --texto-boton: #212121;
     --texto-claro: #FFFFFF;
+    --error: #c62828;
+    --correcto: #2E7D32;
+
 
     /*-- Tipografia --*/
     --titulos: "Montserrat", sans-serif;
@@ -166,6 +169,33 @@ input, select {
     border-radius: var(--radio);
 }
 
+/* - Campo activo: borde naranja - */
+input:focus, select:focus {
+    outline: 2px solid var(--acento);
+    border-color: var(--acento);
+}
+
+/* - Validación en tiempo real - */
+input:user-valid, select:user-valid {border-color: var(--correcto);}
+input:user-invalid, select:user-invalid {border-color: var(--error);}
+
+/* - Mensajes de error: ocultos hasta que haya un error - */
+.error {
+    display: none;
+    margin-top: calc(-1 * var(--espacio-s));
+    color: var(--error);
+    font-size: 0.875rem;
+}
+
+input:user-invalid + .error,
+select:user-invalid + .error {display: block;}
+
+/* - Botón de enviar apagado mientras falten datos - */
+form:invalid .boton {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
 /* - Formato tabla demo + formato celdas tabla - */
 table {
     width: 100%;
@@ -183,6 +213,20 @@ th { /* - Formato cabecera tabla */
     color: var(--texto-claro);    /* texto blanco sobre gris */
 }
 
+/* ---- Estilo pie de página ---- */
+footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--espacio-s);
+    padding: var(--espacio-l) var(--espacio-m);
+    background-color: var(--primario);
+    color: var(--texto-claro);
+    text-align: center;
+}
+
+footer p {margin-bottom: 0;}
+footer a {color: var(--texto-claro);}
 
 /*Estilo version Desktop */ 
     /*Diseño mobile-first, diseño general para mobil, especificaciones para desktop*/
@@ -192,6 +236,11 @@ th { /* - Formato cabecera tabla */
 
     .tarjetas {grid-template-columns: repeat(4, 1fr);}
     .demo-cajas {grid-template-columns: 2fr 1fr;}
+
+    footer {
+        flex-direction: row;
+        justify-content: space-between;
+    }
 }
 
 
