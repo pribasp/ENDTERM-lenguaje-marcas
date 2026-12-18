@@ -15,9 +15,10 @@
       <a href="index.html">
         <img src="assets/logo.svg" id="logo" alt="Tirómetro, ir al inicio" width="200">
       </a>
-      <!--Boton modo oscuro/claro-->
-      <div class="tema-pag">
-        <button type="boton" id ="boton-tema" class="boton-tema">Modo oscuro</button>
+      <!--Boton cabecera/menú: modo oscuro/claro-->
+      <div class=""controles">
+        <button type="boton" id="boton-tema" class="boton-tema">Modo oscuro</button>
+        <button type="boton" id="boton-menu" class="boton-tema" aria-expanded="false">Menú</button>
       </div>
       <!--Menú superior de navegación por la página-->
       <nav>
@@ -40,7 +41,7 @@
         <a href="#lista-espera" class="boton">Apúntate a la lista de espera y no te pierdas ninguna novedad</a>
       </div>
       <figure class="portada-imagen">
-        <img src="assets/portada.jpg" alt="" class="portada-imagen"> <!--imagen portada-->
+        <img src="assets/portada.jpg" alt=""> <!--imagen portada-->
         <figcaption>Imagen generada con IA.</figcaption>
       </figure>
     </section>
@@ -73,7 +74,7 @@
     <!--Seccion Demo App-->
     <section id="demo">
         <h2>Prueba la demo</h2>
-        <p>Datos de ejemplo para mostrar como funciona la aplicación</p>
+        <p>Datos de ejemplo para mostrar cómo funciona la aplicación</p>
         <!--La demo va en dos bloques: Registro por modalidad y Tiempo en club. Cada bloque en una caja-->
         <div class="demo-cajas">
         <!--Caja 1: Registro según modalidad -->
@@ -156,8 +157,10 @@
     </section>
     <!--Sección Lista de espera-->
     <section id="lista-espera">
-      <h2>Lista de espera</h2>
-      <p>Apúntate y te avisaremos cuando la aplicación esté disponible.</p>
+       <div>
+          <h2>Lista de espera</h2>
+          <p>Apúntate y te avisaremos cuando la aplicación esté disponible.</p>
+       </div> 
       <form id="formulario">
         <!--Nombre-->
         <label for="nombre">Nombre</label>

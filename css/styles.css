@@ -91,6 +91,10 @@ header {
 nav {width: 100%;}
 nav ul {list-style: none;}
 
+/* Menú movil: oculto hasta boton */
+nav {display: none;}
+nav.abierto {display: block;}
+
 /* - Formato enlaces menú - */
 nav a {
     display: flex;
@@ -144,6 +148,11 @@ nav a.activo {border-bottom-color: var(--acento);} /* sección actual */
 }
 
 .boton-tema:hover {background-color: var(--avisos);}
+
+.controles{
+    display: flex;
+    gap: var(--espacio-s);
+}
 
 /* -- Estilo tarjetas -- */
 /* .tarjetas organiza .tarjeta, como se colocan todas las tarjetas */
@@ -279,6 +288,8 @@ footer a {color: var(--texto-claro);}
     nav {width: auto;}
     nav ul {display: flex;}
     .controles {order: 3;}
+    nav {display: block;} /*En escritorio, menú visible */
+    #boton-menu {display: none;} /*En escritorio, no mostrar "menú" */
 
     /* Portada y lista de espera: dos columnas */
     #inicio, #lista-espera {

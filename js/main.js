@@ -14,4 +14,20 @@ botonTema.addEventListener("click", function () {
     }
 });
 
+/* Menú desplegable */
+const botonMenu = document.querySelector("#boton-menu");
+const menu = document.querySelector("nav");
+
+botonMenu.addEventListener("click", function () {
+    menu.classList.toggle("abierto");
+
+    if (menu.classList.contains("abierto")) {
+        botonMenu.textContent = "Cerrar";
+        botonMenu.setAttribute("aria-expanded", "true");
+    } else {
+        botonMenu.textContent = "Menú";
+        botonMenu.setAttribute("aria-expanded", "false");
+    }
+});
+
 
