@@ -281,6 +281,8 @@ footer a {color: var(--texto-claro);}
     font-size: 0.875rem;          /* 14px, texto secundario */
 }
 
+body.oscuro .portada-imagen figcaption {color: var(--borde);}
+
 /*Estilo version Desktop */ 
     /*Diseño mobile-first, diseño general para mobil, especificaciones para desktop*/
 @media (min-width: 64rem) {

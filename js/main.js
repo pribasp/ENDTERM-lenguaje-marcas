@@ -30,4 +30,24 @@ botonMenu.addEventListener("click", function () {
     }
 });
 
+/* Sección activa del menú: linea naranja por apartado que se está consultando*/
+const enlaces = document.querySelectorAll("nav a");
+
+enlaces.forEach(function (enlace) {
+    enlace.addEventListener("click", function () {
+        // Quitar la línea naranja de todos los enlaces
+        enlaces.forEach(function (otro) {
+            otro.classList.remove("activo");
+        });
+
+        // Ponerla en el enlace pulsado
+        enlace.classList.add("activo");
+
+        // Cerrar el menú en el móvil
+        menu.classList.remove("abierto");
+        botonMenu.textContent = "Menú";
+        botonMenu.setAttribute("aria-expanded", "false");
+    });
+});
+
 
