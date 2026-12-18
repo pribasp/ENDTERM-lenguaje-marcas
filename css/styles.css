@@ -187,7 +187,10 @@ nav a.activo {border-bottom-color: var(--acento);} /* sección actual */
     border-radius: var(--radio);           /* esquinas redondeadas */
 }
 
-/*Estilo/Formato a las etiquetas (p.e.:filtrar por modalidad, club... */
+/* Aviso estado tiempo: cargando.../No se pudo obtener información*/ 
+#estado-tiempo {font-weight: 600;}
+
+/* Estilo o formato a las etiquetas (p.e.:filtrar por modalidad, club... */
 label {
     display: block;               /* la etiqueta se ubica en propia línea */
     margin-bottom: var(--espacio-s);
