@@ -56,3 +56,4 @@ Usos de la IA:
 
 ## Autoría
 **Alumna**: Paula Ribas
+Datos meteorlógicos: Open-Meteo.
